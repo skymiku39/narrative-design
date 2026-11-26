@@ -9,3 +9,4 @@
 | 文件 | 內容 |
 | --- | --- |
 | [docs/story-design-method.md](docs/story-design-method.md) | 兩個劇情設計模式（從世界觀推出故事、先寫故事再檢查人物），以及加入遊戲需求的迭代草案 |
+| [docs/other-methods-and-extensions.md](docs/other-methods-and-extensions.md) | Claude 提出的草案：其他常見的劇情設計方法，以及現有兩個模式的延伸 |
