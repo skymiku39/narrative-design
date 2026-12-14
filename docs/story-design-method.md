@@ -7,6 +7,7 @@
 - 世界觀只佔遊戲很小的一部分。就算是視覺小說，世界觀也不必嚴謹，只要在劇情裡環環相扣就好。
 - 這兩個模式都只針對劇情，不必百分之百遵守，依自己想要的劇情做取捨。
 - 這兩個模式都**不是**提出者目前在用的方法。目前的方法比較接近先架一個 D&D 式的場子（細節還沒說明）。
+  - 2026-12-12 補記：提出者之後在問答裡說明了這個做法，整理在 [stage-first-method.md](stage-first-method.md)，稱為模式三。同一次問答裡，提出者說模式一、模式二是給別人的入門法。
 
 ## 模式一：從世界觀推出故事
 
@@ -29,7 +30,7 @@ flowchart TD
     M[先定一條主線<br/>例：小紅帽與不吃人的大灰狼] --> C[列出登場人物]
     C --> R{人物是不是只因為<br/>劇情需要才出現？}
     R -- 是 --> F[補上背景與身分<br/>不要當小透明]
-    F --> R
+    F --> K
     R -- 否 --> K{行為和價值觀<br/>符合背景與身分嗎？}
     K -- 符合 --> OK[保留]
     K -- 看起來不合理 --> E{在他的價值觀或世界觀裡<br/>說得通，觀眾也能接受嗎？}
@@ -40,9 +41,12 @@ flowchart TD
     X -- 留白 --> Blank[刻意留白，記下來不要自行補上]
 ```
 
+2026-12-12 補記：圖裡「補上背景與身分」之後，原本畫的是接回上一個問題，Claude 改成直接往下檢查行為與價值觀。提出者在同一天的問答裡表示兩種畫法都可以。
+
 - 人物的價值觀與行為要符合背景和身分，例如天真的公主、愛民的貴族、忠心的僕人、野心家。這些人物可以在同一個世界觀裡合理地同時出現。
 - 人物有不合理的行為或奇怪的設定，只要放在他的價值觀或世界觀中是合理的，而且解釋能被觀眾理解、接受，就沒有問題。
 - 做到這些，基本上就滿足高規格劇情的條件。這是常見又簡單的做法，很多作品用的是劣化版本，差別頂多在有沒有先用一條主線串起來。
+  - 2026-12-12 補記：提出者說明「高規格劇情」指三件事：人物行為都有理由、設定環環相扣、經得起回頭檢視。見 [stage-first-method.md](stage-first-method.md#高規格劇情是什麼)。
 
 ### 這個模式的好處
 
@@ -67,7 +71,29 @@ flowchart TD
 
 - 例：玩法上有「不愛戰爭、邊打邊蓋奇觀」的流派，劇情上就需要一個偏好和平、卻被捲入戰爭的勢力，他的價值觀要能解釋為什麼願意守奇觀而不主動掠奪。設定裡已有「偏好和平的族群」（見 vessel 的 [divine-war.md](https://github.com/pomodorozhong/vessel/blob/main/docs/world-building/divine-war.md)），可以從這裡開始檢查。
 - 需求和劇情都可以讓步，原則仍是「依期望的劇情做取捨」。
+- 這個流程只處理「需要某種人物或勢力才說得通」的需求，也就是玩法與流派。長度、玩家的選擇、分支、產能這幾種需求落在鏈條的其他位置，見[延伸五](other-methods-and-extensions.md#延伸五遊戲需求不只一種)。
+- 走到「留白」時怎麼記，見[延伸四](other-methods-and-extensions.md#延伸四把留白記成清單)的留白清單。
 
 ## 延伸閱讀
 
-[other-methods-and-extensions.md](other-methods-and-extensions.md) 整理了這兩個模式之外的方法，以及兩個模式的延伸，其中「延伸五」接著談玩法流派以外的遊戲需求。那份文件整份都是 Claude 提出的草案，不是討論的結論。
+不知道該用哪一個模式時，先看 [choosing.md](choosing.md)。
+
+下面這些文件都是 Claude 提出的草案，不是討論的結論。只有標〔述〕的部分是提出者 2026-12-12 的回答，記在 stage-first-method.md 和 world-building.md。
+
+| 文件 | 內容 |
+| --- | --- |
+| [stage-first-method.md](stage-first-method.md) | 模式三：先架場子，從重要節點延伸。提出者自己實際在用的做法 |
+| [choosing.md](choosing.md) | 依自己的狀況選要用哪些做法 |
+| [stage-first-flows.md](stage-first-flows.md) | 模式三各個理念的操作流程，全部是草案 |
+| [world-building.md](world-building.md) | 世界觀怎麼建。標〔述〕的是提出者的回答，其餘是草案 |
+| [from-zero.md](from-zero.md) | 什麼都還沒有時，怎麼找出一個起手點 |
+| [outline-to-scenes.md](outline-to-scenes.md) | 決定結局、把節點排成場次、調整節奏 |
+| [other-methods-and-extensions.md](other-methods-and-extensions.md) | 這兩個模式之外的方法，以及兩個模式的延伸。其中「延伸五」接著談玩法流派以外的遊戲需求 |
+| [player-choice.md](player-choice.md) | 玩家操作的角色怎麼檢查 |
+| [iteration.md](iteration.md) | 劇情改了之後要重跑哪些檢查、人物很多或多人協作時怎麼做 |
+| [example-little-red-riding-hood.md](example-little-red-riding-hood.md) | 用「小紅帽與不吃人的大灰狼」把模式二實際跑一遍 |
+| [example-divine-war.md](example-divine-war.md) | 拿 vessel 公開的神權之戰設定對照模式三的每一步 |
+| [example-stage-first-run.md](example-stage-first-run.md) | 借同一份設定當場子，照模式三從頭做一小段劇情 |
+| [templates.md](templates.md) | 把檢查的問題整理成可以複製去填的表格 |
+| [symptoms.md](symptoms.md) | 從「劇情哪裡不對勁」查回該做哪個檢查 |
+| [glossary.md](glossary.md) | 各文件用過的詞 |

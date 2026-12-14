@@ -1,21 +1,70 @@
 # narrative-design
 
-劇情設計的方法筆記：怎麼從世界觀推出人物與故事、怎麼先寫故事再讓人物站得住。另外有幾份 Claude 提出的草案，談怎麼把遊戲需求加進來迭代，以及其他方法與延伸。
+劇情設計的方法筆記：怎麼開發劇情故事。裡面有好幾種做法，依自己的需求和目前的狀況選用，不是一套要從頭照做到尾的流程。
 
 只有 Markdown 文件，不需要安裝。流程圖用 Mermaid，在 GitHub 上直接顯示。
 
+## 從這裡開始
+
+先讀 [docs/choosing.md](docs/choosing.md)。它依「手上已經有什麼、劇情多長、走向要定到多死、是不是遊戲、要檢查到什麼程度、劇情成形之後」列出要做的選擇，每個選擇指到對應的文件，開頭有一張整體的流程圖，最後列了各階段涵蓋到什麼程度。
+
+從頭到尾的大致順序：
+
+| 階段 | 看哪一份 |
+| --- | --- |
+| 什麼都還沒有 | [docs/from-zero.md](docs/from-zero.md) |
+| 要建世界觀 | [docs/world-building.md](docs/world-building.md) |
+| 有了起手點，做出人物、衝突與劇情 | 模式一、二：[docs/story-design-method.md](docs/story-design-method.md)；模式三：[docs/stage-first-method.md](docs/stage-first-method.md) |
+| 決定結局、分場、調節奏 | [docs/outline-to-scenes.md](docs/outline-to-scenes.md) |
+| 改了之後要重查什麼 | [docs/iteration.md](docs/iteration.md) |
+| 哪裡不對勁 | [docs/symptoms.md](docs/symptoms.md) |
+
+台詞、演出與分鏡不在目前的範圍。
+
 ## 文件
 
-建議依下表的順序讀。
+內容的來源分三種，各文件的「狀態」欄照這個標：
+
+- **討論的結論**：2026-11-24 的討論。
+- **提出者的回答**：2026-12-12 的問答，文內標〔述〕。
+- **草案**：Claude 提出或整理的內容，還沒有經過討論，也沒有拿實際的劇情試過。
+
+### 方法
 
 | 文件 | 內容 | 狀態 |
 | --- | --- | --- |
-| [docs/story-design-method.md](docs/story-design-method.md) | 兩個劇情設計模式：從世界觀推出故事、先寫故事再檢查人物 | 討論的結論。其中「怎麼加入遊戲需求」一節是 Claude 的草案 |
-| [docs/other-methods-and-extensions.md](docs/other-methods-and-extensions.md) | 其他常見的劇情設計方法，以及現有兩個模式的延伸 | 整份是 Claude 的草案，出處尚未核對，延伸尚未拿實際劇情試過 |
+| [docs/story-design-method.md](docs/story-design-method.md) | 模式一、模式二：從世界觀推出故事、先寫故事再檢查人物。給別人用的入門法 | 討論的結論。其中「怎麼加入遊戲需求」一節是草案；模式二的流程圖有一處 Claude 的修改，見文內補記 |
+| [docs/stage-first-method.md](docs/stage-first-method.md) | 模式三：先架場子，從重要節點延伸。提出者自己實際在用的做法 | 提出者的回答，加上 Claude 整理的草案，文內逐段標明 |
+| [docs/stage-first-flows.md](docs/stage-first-flows.md) | 模式三的操作流程：把推演、填充、選節點、定走向、主角位置、三種要素、多層說法、伏筆、狀態標記、多人衝突各畫成一張可以照做的流程 | 草案。從提出者的理念推出來的，提出者沒有看過 |
+| [docs/world-building.md](docs/world-building.md) | 世界觀怎麼建：要做到多完整、一定要有的三樣東西、四種起點、加新設定前的檢查、怎麼分類、怎麼給作品取用 | 提出者的回答，加上 Claude 的草案，文內逐段標明 |
+| [docs/from-zero.md](docs/from-zero.md) | 從零開始：什麼都還沒有時，怎麼找出一個起手點 | 草案 |
+| [docs/outline-to-scenes.md](docs/outline-to-scenes.md) | 從大綱到分場：決定結局、把節點排成場次、調整節奏 | 草案。引用提出者回答的地方標〔述〕 |
+| [docs/other-methods-and-extensions.md](docs/other-methods-and-extensions.md) | 其他常見的劇情設計方法、模式一、二的五個延伸，以及延伸和模式三的對照 | 草案。出處尚未核對 |
+| [docs/player-choice.md](docs/player-choice.md) | 玩家的選擇：玩家操作的角色怎麼檢查，三種處理方式各自怎麼做 | 草案 |
+| [docs/iteration.md](docs/iteration.md) | 迭代與協作：改了什麼要重跑哪些檢查、人物很多時怎麼做、多人一起寫時誰維護哪張表 | 草案 |
+
+### 範例
+
+| 文件 | 內容 | 狀態 |
+| --- | --- | --- |
+| [docs/example-little-red-riding-hood.md](docs/example-little-red-riding-hood.md) | 用「小紅帽與不吃人的大灰狼」把模式二跑一遍，再從人物起手試一次，並記下對方法的觀察 | 草案。設定只為示範而編 |
+| [docs/example-stage-first-run.md](docs/example-stage-first-run.md) | 借 vessel 公開的神權之戰當場子，照模式三從頭做一小段劇情：架場子、選節點、推演、處理一次節點衝突、定結局、分場 | 草案。人物與情節是示範用的，不是 vessel 的設定；推演是 Claude 做的 |
+| [docs/example-divine-war.md](docs/example-divine-war.md) | 拿 vessel 公開的神權之戰設定，對照模式三的每一步，並記下對模式三的觀察 | 草案。設定以 vessel 的文件為準，這裡只連結不複製 |
+
+### 工具
+
+這幾份主要是整理上面幾份文件已有的內容，不提出新的方法。少數新增的欄位在文內標明。
+
+| 文件 | 內容 | 狀態 |
+| --- | --- | --- |
+| [docs/choosing.md](docs/choosing.md) | 入口：依自己的狀況選要用哪些做法 | 草案 |
+| [docs/templates.md](docs/templates.md) | 可填寫的範本十二個。配合模式一、二及其延伸的七個（人物總表、人物檢查卡、碰撞表、留白清單、情境包、遊戲需求表、選擇點檢查表）各附一個填好的例子；配合模式三的四個（場子表、重要節點表、多層說法表、伏筆與待定清單）和分場表，例子在模式三的試跑範例 | 草案。前七個只用童話範例填過，後五個只在試跑範例填過一次 |
+| [docs/symptoms.md](docs/symptoms.md) | 症狀對照表：劇情哪裡不對勁時，回頭該做哪個檢查 | 草案 |
+| [docs/glossary.md](docs/glossary.md) | 詞彙表：各文件用過的詞，以及每個詞的來源 | 草案。Claude 的整理 |
 
 ## 記錄慣例
 
 - 記錄討論內容時寫明日期，不寫參與者的名稱。
-- 「討論的結論」與「Claude 提出的草案」分開，草案要明確標示。
+- 「討論的結論」「提出者的回答」與「Claude 提出的草案」分開，草案要明確標示。
 - 方法不綁定特定作品。引用作品設定當例子時，連到該作品 repo 的檔案，不要把設定複製進來。
 - 這個 repo 是公開的，不要放未公開的設定或私人資料。
