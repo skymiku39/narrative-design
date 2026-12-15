@@ -58,7 +58,7 @@
 | [docs/example-structure-templates.md](docs/example-structure-templates.md) | 用「最後一艘渡船」把同一條主線分別套三幕、英雄旅程、Save the Cat、故事圈，逐段檢查轉折是不是人物造成的，選一種排成分場表，再用承諾、推進、兌現檢查。純故事短篇 | 草案。沒有提出者給的框架，設定都是 Claude 編的；各模板的段落是 Claude 的理解 |
 | [docs/example-routes.md](docs/example-routes.md) | 補延伸一還沒走過的兩條路線：從結局倒推（蜂箱），以及從遊戲機制起手、還沒有主線的那一支（山口的電），包含方法 4、方法 8 的風險檢查 | 草案。沒有提出者給的框架，設定都是 Claude 編的 |
 | [docs/example-stage-first-run.md](docs/example-stage-first-run.md) | 借 vessel 公開的神權之戰當場子，照模式三從頭做一小段劇情：架場子、選節點、推演、處理一次節點衝突、定結局、分場 | 草案。人物與情節是示範用的，不是 vessel 的設定；推演是 Claude 做的 |
-| [docs/example-divine-war.md](docs/example-divine-war.md) | 拿 vessel 公開的神權之戰設定，對照模式三的每一步，並記下對模式三的觀察 | 草案。設定以 vessel 的文件為準，這裡只連結不複製 |
+| [docs/example-divine-war.md](docs/example-divine-war.md) | 拿 vessel 公開的神權之戰設定，對照模式三的每一步，並記下對模式三的觀察 | 草案。設定以 vessel 的文件為準，這裡只摘出對照所需的最少內容並連結 |
 
 ### 工具
 

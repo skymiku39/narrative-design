@@ -154,7 +154,7 @@ flowchart TD
 | 延伸一：從人物起手 | [小紅帽](example-little-red-riding-hood.md) |
 | 延伸一：從主題起手 | [書店](example-bookshop.md) |
 | 延伸一：從結局倒推、從遊戲機制起手 | [起手路線](example-routes.md) |
-| 延伸四：留白清單 | [小紅帽](example-little-red-riding-hood.md)、[燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[書店](example-bookshop.md) |
+| 延伸四：留白清單 | [小紅帽](example-little-red-riding-hood.md)、[燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[書店](example-bookshop.md)、[雪花法](example-snowflake.md)、[起手路線](example-routes.md) |
 | 世界觀怎麼建：推演前先有的三樣東西 | [記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) |
 | 世界觀怎麼建：從規則起手、加新設定前的檢查 | [記憶燈](example-memory-lamps.md) |
 | 模式三：架場子、選節點、推演 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)；對照用的是[神權之戰](example-divine-war.md) |
@@ -187,7 +187,7 @@ flowchart TD
 | 什麼都沒有，要想出題材或世界 | [from-zero.md](from-zero.md) 有一份草案，只處理到「找出起手點」。世界觀怎麼建見 [world-building.md](world-building.md)：提出者的回答加上 Claude 的草案。兩者都有範例照著做過，沒有在實際的作品上用過 |
 | 有世界，要找出劇情的入口 | 模式三的「從節點延伸」有四種做法，有一份對照用的範例和兩份從頭試跑的範例（[試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)） |
 | 有主線，要讓人物與衝突站得住 | 最完整。模式二、延伸、範本、症狀對照表都在處理這一段 |
-| 決定結局 | 模式三列了四種來源；[outline-to-scenes.md](outline-to-scenes.md) 補了確認結局的三個問題。草案；燈塔、代筆人、記憶燈三份範例照著做過，沒有在實際的作品上試過 |
+| 決定結局 | 模式三列了四種來源；[outline-to-scenes.md](outline-to-scenes.md) 補了確認結局的三個問題。草案；燈塔、代筆人、記憶燈、書店幾份範例照著做過，沒有在實際的作品上試過 |
 | 安排節奏、分場 | [outline-to-scenes.md](outline-to-scenes.md) 有一份草案。提出者列了節奏不對的跡象、鬆的段落的用途、三種調法，以及過場要素、戰鬥過場這兩種掌控鬆緊的方法；到什麼程度算不對仍是憑經驗。範例照著做過，沒有在實際的作品上試過 |
 | 寫成劇本、台詞、演出 | 沒有，不在這個專案目前的範圍 |
 | 多個玩家互相影響的遊戲 | 沒有，決定不納入 |
