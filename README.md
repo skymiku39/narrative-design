@@ -34,7 +34,7 @@
 
 | 文件 | 內容 | 狀態 |
 | --- | --- | --- |
-| [docs/story-design-method.md](docs/story-design-method.md) | 模式一、模式二：從世界觀推出故事、先寫故事再檢查人物。給別人用的入門法 | 討論的結論。其中「怎麼加入遊戲需求」一節是草案；模式二的流程圖有一處 Claude 的修改，見文內補記 |
+| [docs/story-design-method.md](docs/story-design-method.md) | 模式一、模式二：從世界觀推出故事、先寫故事再檢查人物。給別人用的入門法 | 討論的結論。其中「怎麼加入遊戲需求」一節是草案；模式二的流程圖有一處 Claude 的修改，見文內補記；標「2026-12-12 補記」的幾處記的是提出者的回答 |
 | [docs/stage-first-method.md](docs/stage-first-method.md) | 模式三：先架場子，從重要節點延伸。提出者自己實際在用的做法 | 提出者的回答，加上 Claude 整理的草案，文內逐段標明 |
 | [docs/stage-first-flows.md](docs/stage-first-flows.md) | 模式三的操作流程：把推演、填充、選節點、定走向、主角位置、三種要素、多層說法、伏筆、狀態標記、多人衝突各畫成一張可以照做的流程 | 草案。從提出者的理念推出來的，提出者沒有看過 |
 | [docs/world-building.md](docs/world-building.md) | 世界觀怎麼建：要做到多完整、一定要有的三樣東西、四種起點、加新設定前的檢查、怎麼分類、怎麼給作品取用 | 提出者的回答，加上 Claude 的草案，文內逐段標明 |

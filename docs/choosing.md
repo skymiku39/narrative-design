@@ -160,7 +160,7 @@ flowchart TD
 | 世界觀怎麼建：從規則起手、加新設定前的檢查 | [記憶燈](example-memory-lamps.md) |
 | 模式三：架場子、選節點、推演 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)；對照用的是[神權之戰](example-divine-war.md) |
 | 模式三：推演和節點對不上 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md) |
-| 模式三：三種要素 | [記憶燈](example-memory-lamps.md) |
+| 模式三：三種要素 | [代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) |
 | 模式三：多層說法、伏筆、狀態標記 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) |
 | 模式三：多人的設定衝突 | [船隊](example-river-fleet.md)（模擬） |
 | 走向不預先定：情境包 | [船隊](example-river-fleet.md) |
