@@ -7,7 +7,7 @@
 
 2026-12-12 補充：延伸三的流程圖、路線圖裡的碰撞檢查，以及連到其他草案的連結。相關的草案有：[範例](example-little-red-riding-hood.md)、[範本](templates.md)、[症狀對照表](symptoms.md)、[玩家的選擇](player-choice.md)、[迭代與協作](iteration.md)、[詞彙表](glossary.md)。同一天稍後又補了延伸五最後的「反方向：先有設定，再對應到玩法」，以及「延伸一到五和模式三的對照」一節。不知道該從哪份文件看起時，先看 [choosing.md](choosing.md)。
 
-各方法的出處只寫了作者與書名或文章名，方便查找。這一輪是憑 Claude 既有的知識整理，沒有逐一回頭核對原文，引用前請自行確認。
+各方法的出處只寫了作者與書名或文章名，方便查找。最初是憑 Claude 既有的知識整理。2026-12-14 用網路上查得到的資料把二十項出處核對了一輪：作者、書名或文章名沒有查到錯的，補了幾處用語、年份和原本沒寫的出處。這一輪多半只對到維基百科、作者網站或二手的摘要，沒有讀原書，Egri、Truby、King 的內容尤其如此，正式引用前請再對原文。
 
 ## 一、用同一條鏈條看所有方法
 
@@ -55,11 +55,11 @@ flowchart LR
 - 和現有模式的關係：互補。模式一、二管的是「人物合不合理」，模板管的是「事情在什麼時候發生」。兩個模式都沒有處理節奏。
 - 適合：主線已經有了，但不知道怎麼分段、哪裡該有轉折。
 - 風險：照表填空，轉折是模板要求的，不是人物造成的。對應到模式二，就是「人物只因為劇情需要才行動」的另一種形式。
-- 補充：起承轉合不依賴衝突，靠「轉」帶來的對照推動，適合日常系或氣氛重於對抗的故事。
+- 補充：起承轉合常被說成不依賴衝突，靠「轉」帶來的對照推動，適合日常系或氣氛重於對抗的故事。「不需要衝突」這個說法有爭議，用這個結構的作品不少仍然有衝突。
 
 ### 3. 從人物的缺陷與變化起手
 
-先定主角「想要什麼」「真正需要什麼」「相信了什麼錯誤的事」，故事就是逼他面對這件事的過程。出處：John Truby《The Anatomy of Story》、K.M. Weiland 的人物弧線系列。
+先定主角「想要什麼」「真正需要什麼」「相信了什麼錯誤的事」，故事就是逼他面對這件事的過程。出處：John Truby《The Anatomy of Story》、K.M. Weiland 的人物弧線系列。Truby 的用語是慾望（desire）與需要（need）；「相信的謊言」（the Lie the character believes）是 Weiland 的用語。
 
 - 和模式一的關係：模式一的價值觀是固定的，這個方法讓價值觀在故事中被動搖。這是現有模式沒有涵蓋的地方（見下面的延伸二）。
 - 適合：以單一主角的成長為核心的故事。
@@ -82,7 +82,7 @@ flowchart LR
 
 ### 6. 邊寫邊發現
 
-不先列大綱，把人物丟進一個情境，看他們會做什麼，寫完再回頭修。George R.R. Martin 把這種作者稱為「園丁」，相對於先畫藍圖的「建築師」；Stephen King 在《On Writing》裡也主張從情境而不是情節出發。
+不先列大綱，把人物丟進一個情境，看他們會做什麼，寫完再回頭修。George R.R. Martin 在訪談裡把這種作者稱為「園丁」，相對於先畫藍圖的「建築師」；Stephen King 在《On Writing》裡也主張從情境而不是情節出發。
 
 - 和模式一的關係：這是模式一的即興版本。價值觀和行為模式要先想清楚，但不預先推到故事那一環。
 - 適合：一個人寫、可以大幅重寫的作品。
@@ -101,12 +101,12 @@ flowchart LR
 
 ### 8. 從遊戲機制或玩家體驗起手
 
-- 體驗倒推：先定玩家該有什麼感受，再選能產生這種感受的機制與劇情。出處：MDA 框架（Hunicke、LeBlanc、Zubek）。
-- 機制即敘事：讓玩法本身表達劇情的意思，不靠過場動畫。反面例子是玩法和劇情互相矛盾（劇情說主角厭惡殺戮，玩法卻鼓勵殺敵）。
+- 體驗倒推：先定玩家該有什麼感受，再選能產生這種感受的機制與劇情。出處：MDA 框架，Robin Hunicke、Marc LeBlanc、Robert Zubek 的〈MDA: A Formal Approach to Game Design and Game Research〉（2004）。
+- 機制即敘事：讓玩法本身表達劇情的意思，不靠過場動畫。反面例子是玩法和劇情互相矛盾（劇情說主角厭惡殺戮，玩法卻鼓勵殺敵），這個現象叫 ludonarrative dissonance，出自 Clint Hocking 2007 年談《BioShock》的文章〈Ludonarrative Dissonance in Bioshock〉。
 - 環境敘事：故事放在場景和物件裡，讓玩家自己拼起來。Henry Jenkins 的〈Game Design as Narrative Architecture〉把遊戲敘事分成喚起的、演出的、嵌入的、湧現的四種。
 - 湧現敘事：只設計規則與角色的行為傾向，故事由系統跑出來，例如《RimWorld》《Dwarf Fortress》。這其實是把模式一交給程式執行，價值觀與行為模式寫成規則。
-- 片段式敘事（storylets）：把劇情拆成很多獨立的小段，每段寫明出現的條件，由玩家目前的狀態決定會遇到哪些。出處：Failbetter Games 的 quality-based narrative、Emily Short 的相關文章。
-- 分支結構的常見形狀：Sam Kabo Ashwell 的〈Standard Patterns in Choice-Based Games〉整理了幾種，例如「分支後收束」，可以在決定分支規模時當參考。
+- 片段式敘事（storylets）：把劇情拆成很多獨立的小段，每段寫明出現的條件，由玩家目前的狀態決定會遇到哪些。出處：Failbetter Games 的 quality-based narrative；Emily Short 的〈Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures〉（2016）與〈Storylets: You Want Them〉（2019）。
+- 分支結構的常見形狀：Sam Kabo Ashwell 的〈Standard Patterns in Choice-Based Games〉（2015）整理了幾種，例如「分支後收束」，可以在決定分支規模時當參考。
 
 和現有模式的關係：方法文件裡「怎麼加入遊戲需求」的草案，是把需求當成事後加進來的條件。這一類方法反過來，把機制或體驗當成起點。
 
@@ -114,9 +114,9 @@ flowchart LR
 
 這些不是完整的方法，但可以和任何一種搭配：
 
-- 「所以」和「但是」：兩場戲之間如果只能用「然後」連起來，就代表沒有因果。出自 Trey Parker 與 Matt Stone 的編劇課。
+- 「所以」和「但是」：兩場戲之間如果只能用「然後」連起來，就代表沒有因果。出自 Trey Parker 與 Matt Stone 在紐約大學課堂上的分享。
 - 場景與後續：一場戲是「目標、衝突、挫敗」，接著是「反應、兩難、決定」。出處：Dwight Swain《Techniques of the Selling Writer》。
-- 承諾、推進、兌現：開頭向觀眾承諾了什麼，中間要讓人感覺在靠近，結尾要兌現。出自 Brandon Sanderson 的寫作課。
+- 承諾、推進、兌現：開頭向觀眾承諾了什麼，中間要讓人感覺在靠近，結尾要兌現。出自 Brandon Sanderson 在楊百翰大學的寫作課講座。
 
 ### 怎麼選
 
