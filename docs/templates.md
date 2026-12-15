@@ -2,7 +2,7 @@
 
 2026-12-12 整理。**整份文件都是 Claude 提出的草案，不是討論的結論。**
 
-把 [story-design-method.md](story-design-method.md) 的模式二、[other-methods-and-extensions.md](other-methods-and-extensions.md) 的延伸，以及 [stage-first-method.md](stage-first-method.md) 的模式三，整理成可以直接複製去填的表格。前七個範本各附一個填好的例子，例子取自[小紅帽的範例](example-little-red-riding-hood.md)。第八到十二個的填寫例子在[模式三的試跑範例](example-stage-first-run.md)，各範本下面有連結。
+把 [story-design-method.md](story-design-method.md) 的模式二、[other-methods-and-extensions.md](other-methods-and-extensions.md) 的延伸，以及 [stage-first-method.md](stage-first-method.md) 的模式三，整理成可以直接複製去填的表格。前七個範本各附一個填好的例子，例子取自[小紅帽的範例](example-little-red-riding-hood.md)。第八到十二個的填寫例子在[模式三的試跑範例](example-stage-first-run.md)，各範本下面有連結。之後的範例又填了哪些，見文末的[其他填過的例子](#其他填過的例子)。
 
 範本主要是整理已有的內容。少數欄位是這份草案加的，例如留白清單的編號、情境包的介入點，都在各範本的說明裡標明。
 
@@ -439,11 +439,32 @@
 
 填好的例子見[試跑範例的第六節](example-stage-first-run.md#六分場表)，包含填完後依鬆緊做的一次調整。
 
+## 其他填過的例子
+
+2026-12-14 到 12-16 的四份範例照方法的步驟做，途中也填了這些範本。上面每個範本下的例子沒有換掉，這張表只列還可以去哪裡看。
+
+| 範本 | 哪幾份範例填過 | 備註 |
+| --- | --- | --- |
+| 人物總表 | [船隊](example-river-fleet.md) | 加了「級別」欄；走向不預先定，第一行填的是局面 |
+| 人物檢查卡 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | 船隊只有摘要 |
+| 碰撞表 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | |
+| 留白清單 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | |
+| 情境包 | [船隊](example-river-fleet.md) | 從局面起手做的，不是從故事改回去的 |
+| 遊戲需求表 | [記憶燈](example-memory-lamps.md) | 示範了玩法與流派、長度、產能三種 |
+| 選擇點檢查表 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | 代筆人三個選擇點（兩個方式三、一個方式一加方式二）；船隊一個方式二 |
+| 場子表 | [記憶燈](example-memory-lamps.md) | 有核心規則、沒解決的大問題兩行 |
+| 重要節點表 | [記憶燈](example-memory-lamps.md) | 包含一次推演和節點對不上的處理 |
+| 多層說法表 | [記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) | 記憶燈多記了一欄「為什麼變成這樣」 |
+| 伏筆與待定清單 | [代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) | |
+| 分場表 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) | 三份各有一次依鬆緊做的調整 |
+
+燈塔、代筆人、記憶燈的框架是提出者給的，船隊沒有；細節都是 Claude 補的，題材為示範而編。
+
 ## 這些範本還沒驗到的
 
-- 第八到十二個範本只在一份很短的試跑範例裡填過一次，填的人是 Claude。
-- 場子表的「知道什麼」一欄是試跑之後加的，只在那一份範例裡填過。
-- 前七個範本只用童話範例填過一次，人物多的時候這些表會不會太重，還不知道。
-- 情境包的例子是從已經寫好的故事改回去的，不是真的從局面起手做出來的，也沒有實際玩過。
-- 遊戲需求表的例子是假設的需求，五種需求裡只示範了三種。
-- 選擇點檢查表只填過一個選擇點。
+- 第八到十二個範本原本只在一份很短的試跑範例裡填過一次。之後的範例又填了幾次（見上一節），填的人都是 Claude。
+- 場子表的「知道什麼」一欄是試跑之後加的，在試跑範例和記憶燈的範例裡填過。
+- 前七個範本原本只用童話範例填過一次，之後的範例又填了幾次。船隊的範例試了人物分級，但只寫了摘要；人物多的時候填完整的卡會不會太重，還不知道。
+- 上面情境包的例子是從已經寫好的故事改回去的。船隊的範例是從局面起手做的，但兩份都沒有實際玩過。
+- 上面遊戲需求表的例子是假設的需求，示範了玩家的選擇、產能、重玩與分支；記憶燈的範例補了玩法與流派、長度與節奏。五種都有例子，但都是為示範而編，沒有來自實際的遊戲。
+- 選擇點檢查表在上面只填過一個選擇點，之後的範例又填了四個。都沒有在實際的遊戲上試過。

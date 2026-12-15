@@ -131,8 +131,8 @@ flowchart TD
 | [example-little-red-riding-hood.md](example-little-red-riding-hood.md) | 用童話把模式二從頭跑了一遍 |
 | [example-lighthouse.md](example-lighthouse.md) | 短篇的純故事：照從零開始、模式一、大綱到分場的步驟，從一顆種子做到分場表。框架是提出者給的，細節是 Claude 補的 |
 | [example-ghostwriter.md](example-ghostwriter.md) | 視覺小說的短篇：照模式二與延伸、玩家的選擇、大綱到分場的步驟，從主線做到分場表，包含三個選擇點和一次節奏的調整。框架是提出者給的，細節是 Claude 補的 |
-| [example-memory-lamps.md](example-memory-lamps.md) | 有玩法的遊戲，中篇：照世界觀怎麼建、模式三的十張流程、加入遊戲需求、迭代的步驟做一遍，包含一次推演和節點對不上的處理。原則是提出者給的，設定是 Claude 補的 |
-| [example-river-fleet.md](example-river-fleet.md) | 走向不預先定的遊戲局面：照情境包、方式二、人物分級、多人設定衝突的步驟做一遍。設定都是 Claude 編的，多人協作是模擬的 |
+| [example-memory-lamps.md](example-memory-lamps.md) | 有玩法的遊戲，中篇：照世界觀怎麼建、模式三的十張流程、加入遊戲需求、大綱到分場、迭代的步驟做一遍，包含一次推演和節點對不上的處理。原則是提出者給的，設定是 Claude 補的 |
+| [example-river-fleet.md](example-river-fleet.md) | 走向不預先定的遊戲局面：照情境包、方式二、人物分級、多人設定衝突、迭代的步驟做一遍。設定都是 Claude 編的，多人協作是模擬的 |
 | [example-stage-first-run.md](example-stage-first-run.md) | 照模式三從頭做一小段劇情，包含推演的過程和一次節點衝突的處理 |
 | [example-divine-war.md](example-divine-war.md) | 拿一份已經寫好的公開設定，對照模式三的每一步。不是從頭做一次 |
 
@@ -143,9 +143,9 @@ flowchart TD
 | 階段 | 涵蓋程度 |
 | --- | --- |
 | 什麼都沒有，要想出題材或世界 | [from-zero.md](from-zero.md) 有一份草案，只處理到「找出起手點」。世界觀怎麼建見 [world-building.md](world-building.md)：提出者的回答加上 Claude 的草案，沒有實際用過 |
-| 有世界，要找出劇情的入口 | 模式三的「從節點延伸」有四種做法，有一份對照用的範例和一份從頭試跑的範例 |
+| 有世界，要找出劇情的入口 | 模式三的「從節點延伸」有四種做法，有一份對照用的範例和兩份從頭試跑的範例（[試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)） |
 | 有主線，要讓人物與衝突站得住 | 最完整。模式二、延伸、範本、症狀對照表都在處理這一段 |
-| 決定結局 | 模式三列了四種來源；[outline-to-scenes.md](outline-to-scenes.md) 補了確認結局的三個問題。草案，沒有試過 |
+| 決定結局 | 模式三列了四種來源；[outline-to-scenes.md](outline-to-scenes.md) 補了確認結局的三個問題。草案；燈塔、代筆人、記憶燈三份範例照著做過，沒有在實際的作品上試過 |
 | 安排節奏、分場 | [outline-to-scenes.md](outline-to-scenes.md) 有一份草案。提出者列了節奏不對的跡象、鬆的段落的用途、三種調法，以及過場要素、戰鬥過場這兩種掌控鬆緊的方法；到什麼程度算不對仍是憑經驗 |
 | 寫成劇本、台詞、演出 | 沒有，不在這個專案目前的範圍 |
 | 多個玩家互相影響的遊戲 | 沒有，決定不納入 |
