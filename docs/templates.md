@@ -2,7 +2,7 @@
 
 2026-12-12 整理。**整份文件都是 Claude 提出的草案，不是討論的結論。**
 
-把 [story-design-method.md](story-design-method.md) 的模式二、[other-methods-and-extensions.md](other-methods-and-extensions.md) 的延伸，以及 [stage-first-method.md](stage-first-method.md) 的模式三，整理成可以直接複製去填的表格。前七個範本各附一個填好的例子，例子取自[小紅帽的範例](example-little-red-riding-hood.md)。第八到十二個的填寫例子在[模式三的試跑範例](example-stage-first-run.md)，各範本下面有連結。之後的範例又填了哪些，見文末的[其他填過的例子](#其他填過的例子)。
+把 [story-design-method.md](story-design-method.md) 的模式二、[other-methods-and-extensions.md](other-methods-and-extensions.md) 的延伸，以及 [stage-first-method.md](stage-first-method.md) 的模式三，整理成可以直接複製去填的表格。前七個範本各附一個填好的例子，例子取自[小紅帽的範例](example-little-red-riding-hood.md)；遊戲需求表例外，小紅帽沒有玩法，需求是另外假設的。第八到十二個的填寫例子在[模式三的試跑範例](example-stage-first-run.md)，各範本下面有連結。之後的範例又填了哪些，見文末的[其他填過的例子](#其他填過的例子)。
 
 範本主要是整理已有的內容。少數欄位是這份草案加的，例如留白清單的編號、情境包的介入點，都在各範本的說明裡標明。
 
@@ -248,7 +248,7 @@
 
 ## 六、遊戲需求表
 
-每一項來自遊戲的條件佔一列。先分種類，再依種類決定回頭動鏈條的哪裡。
+每一項來自遊戲的條件佔一列。純故事的長度、人數這類製作限制，也可以記在這裡。先分種類，再依種類決定回頭動鏈條的哪裡。
 
 ```markdown
 | 編號 | 需求 | 種類 | 落在鏈條的哪裡 | 需要什麼才說得通 | 檢查結果 | 處理 |

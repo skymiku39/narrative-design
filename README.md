@@ -16,6 +16,7 @@
 | 要建世界觀 | [docs/world-building.md](docs/world-building.md) |
 | 有了起手點，做出人物、衝突與劇情 | 模式一、二：[docs/story-design-method.md](docs/story-design-method.md)；模式三：[docs/stage-first-method.md](docs/stage-first-method.md) |
 | 決定結局、分場、調節奏 | [docs/outline-to-scenes.md](docs/outline-to-scenes.md) |
+| 遊戲裡玩家可以做決定 | [docs/player-choice.md](docs/player-choice.md) |
 | 改了之後要重查什麼 | [docs/iteration.md](docs/iteration.md) |
 | 哪裡不對勁 | [docs/symptoms.md](docs/symptoms.md) |
 

@@ -19,7 +19,7 @@ flowchart TD
     S -- 世界觀、勢力、大事件 --> M3[模式三<br/>場子、節點、推演<br/>stage-first-method、stage-first-flows]
     S -- 世界觀，想順著推 --> M1[模式一<br/>順著鏈條推出故事]
     S -- 一條主線 --> M2[模式二<br/>檢查每個人物]
-    S -- 結局、主題、人物<br/>機制 --> R[延伸一的路線]
+    S -- 結局、主題、一個人物<br/>遊戲機制 --> R[延伸一的路線]
     S -- 一個局面 --> P
     R --> M2
     M1 --> M2
@@ -95,9 +95,10 @@ flowchart TD
 
 | 狀況 | 看哪裡 |
 | --- | --- |
-| 有玩法、長度、產能這類條件要劇情配合 | 方法文件的「怎麼加入遊戲需求」（只處理玩法與流派）、延伸文件的[延伸五](other-methods-and-extensions.md#延伸五遊戲需求不只一種)（長度、產能等其他需求），以及範本的[遊戲需求表](templates.md#六遊戲需求表) |
+| 有玩法、長度、產能這類條件要劇情配合 | 方法文件的[「怎麼加入遊戲需求」](story-design-method.md#怎麼加入遊戲需求尚未討論)（草案，只處理玩法與流派）、延伸文件的[延伸五](other-methods-and-extensions.md#延伸五遊戲需求不只一種)（長度、產能等其他需求），以及範本的[遊戲需求表](templates.md#六遊戲需求表) |
 | 設定已經有了，要對應到玩法 | 延伸五最後的[反方向：先有設定，再對應到玩法](other-methods-and-extensions.md#反方向先有設定再對應到玩法) |
 | 玩家可以做決定 | [player-choice.md](player-choice.md)。用模式三的話，另見那份文件的「用模式三的時候」一節 |
+| 玩家的選擇越來越多，分支寫不完 | [player-choice.md](player-choice.md#選擇太多的時候) 的「選擇太多的時候」；範例見[藥局](example-night-pharmacy.md) |
 | 不是遊戲 | 這一節跳過 |
 
 ## 五、要檢查到什麼程度
