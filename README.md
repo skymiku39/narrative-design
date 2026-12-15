@@ -39,7 +39,7 @@
 | [docs/world-building.md](docs/world-building.md) | 世界觀怎麼建：要做到多完整、一定要有的三樣東西、四種起點、加新設定前的檢查、怎麼分類、怎麼給作品取用 | 提出者的回答，加上 Claude 的草案，文內逐段標明 |
 | [docs/from-zero.md](docs/from-zero.md) | 從零開始：什麼都還沒有時，怎麼找出一個起手點 | 草案 |
 | [docs/outline-to-scenes.md](docs/outline-to-scenes.md) | 從大綱到分場：決定結局、把節點排成場次、調整節奏 | 草案。引用提出者回答的地方標〔述〕 |
-| [docs/other-methods-and-extensions.md](docs/other-methods-and-extensions.md) | 其他常見的劇情設計方法、模式一、二的五個延伸，以及延伸和模式三的對照 | 草案。出處尚未核對 |
+| [docs/other-methods-and-extensions.md](docs/other-methods-and-extensions.md) | 其他常見的劇情設計方法、模式一、二的五個延伸，以及延伸和模式三的對照 | 草案。出處 2026-12-14 用網路資料核對過一輪，沒有讀原書 |
 | [docs/player-choice.md](docs/player-choice.md) | 玩家的選擇：玩家操作的角色怎麼檢查，三種處理方式各自怎麼做 | 草案 |
 | [docs/iteration.md](docs/iteration.md) | 迭代與協作：改了什麼要重跑哪些檢查、人物很多時怎麼做、多人一起寫時誰維護哪張表 | 草案 |
 
@@ -48,6 +48,9 @@
 | 文件 | 內容 | 狀態 |
 | --- | --- | --- |
 | [docs/example-little-red-riding-hood.md](docs/example-little-red-riding-hood.md) | 用「小紅帽與不吃人的大灰狼」把模式二跑一遍，再從人物起手試一次，並記下對方法的觀察 | 草案。設定只為示範而編 |
+| [docs/example-lighthouse.md](docs/example-lighthouse.md) | 用「燈塔管理員」照從零開始、模式一、大綱到分場的步驟，從一顆種子做到分場表。短篇的純故事 | 框架是提出者的回答，細節是 Claude 補的草案，文內逐段標明。設定只為示範而編 |
+| [docs/example-ghostwriter.md](docs/example-ghostwriter.md) | 用「代筆人」照模式二與延伸、玩家的選擇、大綱到分場的步驟，從主線做到分場表。視覺小說的短篇 | 框架是提出者的回答，細節是 Claude 補的草案，文內逐段標明。設定只為示範而編 |
+| [docs/example-memory-lamps.md](docs/example-memory-lamps.md) | 用「記憶燈與修理匠」照世界觀怎麼建、模式三的流程、加入遊戲需求、大綱到分場、迭代的步驟，從一條規則和一個玩法做到分場表，再改一次劇情。有玩法的遊戲，中篇 | 提出者給的是原則，設定是 Claude 補的草案，文內逐段標明。設定只為示範而編 |
 | [docs/example-stage-first-run.md](docs/example-stage-first-run.md) | 借 vessel 公開的神權之戰當場子，照模式三從頭做一小段劇情：架場子、選節點、推演、處理一次節點衝突、定結局、分場 | 草案。人物與情節是示範用的，不是 vessel 的設定；推演是 Claude 做的 |
 | [docs/example-divine-war.md](docs/example-divine-war.md) | 拿 vessel 公開的神權之戰設定，對照模式三的每一步，並記下對模式三的觀察 | 草案。設定以 vessel 的文件為準，這裡只連結不複製 |
 
@@ -58,7 +61,7 @@
 | 文件 | 內容 | 狀態 |
 | --- | --- | --- |
 | [docs/choosing.md](docs/choosing.md) | 入口：依自己的狀況選要用哪些做法 | 草案 |
-| [docs/templates.md](docs/templates.md) | 可填寫的範本十二個。配合模式一、二及其延伸的七個（人物總表、人物檢查卡、碰撞表、留白清單、情境包、遊戲需求表、選擇點檢查表）各附一個填好的例子；配合模式三的四個（場子表、重要節點表、多層說法表、伏筆與待定清單）和分場表，例子在模式三的試跑範例 | 草案。前七個只用童話範例填過，後五個只在試跑範例填過一次 |
+| [docs/templates.md](docs/templates.md) | 可填寫的範本十二個。配合模式一、二及其延伸的七個（人物總表、人物檢查卡、碰撞表、留白清單、情境包、遊戲需求表、選擇點檢查表）各附一個填好的例子；配合模式三的四個（場子表、重要節點表、多層說法表、伏筆與待定清單）和分場表，例子在模式三的試跑範例 | 草案。前七個原本只用童話範例填過，後五個只在試跑範例填過一次；2026-12-14 的三份範例（燈塔、代筆人、記憶燈）各填了其中幾個 |
 | [docs/symptoms.md](docs/symptoms.md) | 症狀對照表：劇情哪裡不對勁時，回頭該做哪個檢查 | 草案 |
 | [docs/glossary.md](docs/glossary.md) | 詞彙表：各文件用過的詞，以及每個詞的來源 | 草案。Claude 的整理 |
 
