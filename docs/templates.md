@@ -441,24 +441,24 @@
 
 ## 其他填過的例子
 
-2026-12-14 到 12-16 的四份範例照方法的步驟做，途中也填了這些範本。上面每個範本下的例子沒有換掉，這張表只列還可以去哪裡看。
+2026-12-14 到 12-16 的五份範例照方法的步驟做，途中也填了這些範本。上面每個範本下的例子沒有換掉，這張表只列還可以去哪裡看。
 
 | 範本 | 哪幾份範例填過 | 備註 |
 | --- | --- | --- |
 | 人物總表 | [船隊](example-river-fleet.md) | 加了「級別」欄；走向不預先定，第一行填的是局面 |
 | 人物檢查卡 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | 船隊只有摘要 |
-| 碰撞表 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | |
-| 留白清單 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | |
+| 碰撞表 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[書店](example-bookshop.md) | |
+| 留白清單 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[書店](example-bookshop.md) | |
 | 情境包 | [船隊](example-river-fleet.md) | 從局面起手做的，不是從故事改回去的 |
 | 遊戲需求表 | [記憶燈](example-memory-lamps.md) | 示範了玩法與流派、長度、產能三種 |
 | 選擇點檢查表 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md) | 代筆人三個選擇點（兩個方式三、一個方式一加方式二）；船隊一個方式二 |
 | 場子表 | [記憶燈](example-memory-lamps.md) | 有核心規則、沒解決的大問題兩行 |
 | 重要節點表 | [記憶燈](example-memory-lamps.md) | 包含一次推演和節點對不上的處理 |
 | 多層說法表 | [記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) | 記憶燈多記了一欄「為什麼變成這樣」 |
-| 伏筆與待定清單 | [代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) | |
-| 分場表 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) | 三份各有一次依鬆緊做的調整 |
+| 伏筆與待定清單 | [代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md)、[書店](example-bookshop.md) | |
+| 分場表 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md)、[書店](example-bookshop.md) | 燈塔、代筆人、記憶燈各有一次依鬆緊做的調整；書店比較了兩種呈現順序 |
 
-燈塔、代筆人、記憶燈的框架是提出者給的，船隊沒有；細節都是 Claude 補的，題材為示範而編。
+燈塔、代筆人、記憶燈的框架是提出者給的，船隊和書店沒有；細節都是 Claude 補的，題材為示範而編。
 
 ## 這些範本還沒驗到的
 
