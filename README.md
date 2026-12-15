@@ -53,6 +53,10 @@
 | [docs/example-memory-lamps.md](docs/example-memory-lamps.md) | 用「記憶燈與修理匠」照世界觀怎麼建、模式三的流程、加入遊戲需求、大綱到分場、迭代的步驟，從一條規則和一個玩法做到分場表，再改一次劇情。有玩法的遊戲，中篇 | 提出者給的是原則，設定是 Claude 補的草案，文內逐段標明。設定只為示範而編 |
 | [docs/example-river-fleet.md](docs/example-river-fleet.md) | 用「河上的船隊」照情境包、方式二、人物分級、多人設定衝突、迭代的步驟，做一個走向不預先定的遊戲局面，補前三份沒做到的部分 | 草案。沒有提出者給的框架，設定都是 Claude 編的；多人協作的部分是模擬的 |
 | [docs/example-bookshop.md](docs/example-bookshop.md) | 用「舊書店的訂書單」照從零開始的第三步（種子相撞、加限制）、延伸一從主題起手的路線、結構模板、調動呈現順序的步驟做一遍，補前面範例沒走到的路。純故事短篇 | 草案。沒有提出者給的框架，設定都是 Claude 編的 |
+| [docs/example-night-pharmacy.md](docs/example-night-pharmacy.md) | 用「夜班藥局」從症狀對照表的「分支越寫越多」出發，照玩家的選擇裡的分支後收束與片段式敘事各做一次。以文字為主的遊戲短篇 | 草案。沒有提出者給的框架，設定都是 Claude 編的 |
+| [docs/example-snowflake.md](docs/example-snowflake.md) | 用兩個小故事各走一次雪花法（一句話、一段、一頁，每層跑一輪模式二的檢查）和邊寫邊發現（先定價值觀與行為模式，寫完再回頭修）。純故事 | 草案。沒有提出者給的框架，設定都是 Claude 編的 |
+| [docs/example-structure-templates.md](docs/example-structure-templates.md) | 用「最後一艘渡船」把同一條主線分別套三幕、英雄旅程、Save the Cat、故事圈，逐段檢查轉折是不是人物造成的，選一種排成分場表，再用承諾、推進、兌現檢查。純故事短篇 | 草案。沒有提出者給的框架，設定都是 Claude 編的；各模板的段落是 Claude 的理解 |
+| [docs/example-routes.md](docs/example-routes.md) | 補延伸一還沒走過的兩條路線：從結局倒推（蜂箱），以及從遊戲機制起手、還沒有主線的那一支（山口的電），包含方法 4、方法 8 的風險檢查 | 草案。沒有提出者給的框架，設定都是 Claude 編的 |
 | [docs/example-stage-first-run.md](docs/example-stage-first-run.md) | 借 vessel 公開的神權之戰當場子，照模式三從頭做一小段劇情：架場子、選節點、推演、處理一次節點衝突、定結局、分場 | 草案。人物與情節是示範用的，不是 vessel 的設定；推演是 Claude 做的 |
 | [docs/example-divine-war.md](docs/example-divine-war.md) | 拿 vessel 公開的神權之戰設定，對照模式三的每一步，並記下對模式三的觀察 | 草案。設定以 vessel 的文件為準，這裡只連結不複製 |
 
@@ -63,7 +67,7 @@
 | 文件 | 內容 | 狀態 |
 | --- | --- | --- |
 | [docs/choosing.md](docs/choosing.md) | 入口：依自己的狀況選要用哪些做法 | 草案 |
-| [docs/templates.md](docs/templates.md) | 可填寫的範本十二個。配合模式一、二及其延伸的七個（人物總表、人物檢查卡、碰撞表、留白清單、情境包、遊戲需求表、選擇點檢查表）各附一個填好的例子；配合模式三的四個（場子表、重要節點表、多層說法表、伏筆與待定清單）和分場表，例子在模式三的試跑範例 | 草案。前七個原本只用童話範例填過，後五個只在試跑範例填過一次；2026-12-14 之後的五份範例（燈塔、代筆人、記憶燈、船隊、書店）各填了其中幾個 |
+| [docs/templates.md](docs/templates.md) | 可填寫的範本十二個。配合模式一、二及其延伸的七個（人物總表、人物檢查卡、碰撞表、留白清單、情境包、遊戲需求表、選擇點檢查表）各附一個填好的例子；配合模式三的四個（場子表、重要節點表、多層說法表、伏筆與待定清單）和分場表，例子在模式三的試跑範例 | 草案。前七個原本只用童話範例填過，後五個只在試跑範例填過一次；2026-12-14 之後的範例（燈塔、代筆人、記憶燈、船隊、書店、藥局、雪花法、結構模板、起手路線）各填了其中幾個 |
 | [docs/symptoms.md](docs/symptoms.md) | 症狀對照表：劇情哪裡不對勁時，回頭該做哪個檢查 | 草案 |
 | [docs/glossary.md](docs/glossary.md) | 詞彙表：各文件用過的詞，以及每個詞的來源 | 草案。Claude 的整理 |
 

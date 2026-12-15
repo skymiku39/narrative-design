@@ -134,8 +134,49 @@ flowchart TD
 | [example-memory-lamps.md](example-memory-lamps.md) | 有玩法的遊戲，中篇：照世界觀怎麼建、模式三的十張流程、加入遊戲需求、大綱到分場、迭代的步驟做一遍，包含一次推演和節點對不上的處理。原則是提出者給的，設定是 Claude 補的 |
 | [example-river-fleet.md](example-river-fleet.md) | 走向不預先定的遊戲局面：照情境包、方式二、人物分級、多人設定衝突、迭代的步驟做一遍。設定都是 Claude 編的，多人協作是模擬的 |
 | [example-bookshop.md](example-bookshop.md) | 純故事短篇：兩顆通不過的種子相撞、加限制，從主題起手走延伸一的路線，套起承轉合，再比較兩種呈現順序。設定都是 Claude 編的 |
+| [example-night-pharmacy.md](example-night-pharmacy.md) | 分支寫不完的時候：第一晚用分支後收束，之後改成片段式敘事，每一段寫明出現的條件。設定都是 Claude 編的 |
+| [example-snowflake.md](example-snowflake.md) | 雪花法：一句話、一段、一頁，每一層都跑一輪檢查；邊寫邊發現：先定人物的價值觀與行為模式，寫完再回頭修，並看大改的成本。設定都是 Claude 編的 |
+| [example-structure-templates.md](example-structure-templates.md) | 同一條主線套四種結構模板，比較哪一段是模板要求、哪一段是人物造成的，再選一種排成分場表。設定都是 Claude 編的 |
+| [example-routes.md](example-routes.md) | 延伸一的兩條路線：從結局倒推，以及從遊戲機制起手、還沒有主線的那一支，各附方法 4、方法 8 的風險檢查。設定都是 Claude 編的 |
 | [example-stage-first-run.md](example-stage-first-run.md) | 照模式三從頭做一小段劇情，包含推演的過程和一次節點衝突的處理 |
 | [example-divine-war.md](example-divine-war.md) | 拿一份已經寫好的公開設定，對照模式三的每一步。不是從頭做一次 |
+
+### 哪個做法在哪份範例走過
+
+想看某個做法照著做是什麼樣子，用這張表找。範例都是為示範而編的題材，做的人是 Claude。
+
+| 做法 | 走過的範例 |
+| --- | --- |
+| 從零開始：列種子、四個問題、寫成一句話 | [燈塔](example-lighthouse.md)、[書店](example-bookshop.md) |
+| 從零開始：種子相撞、加上限制 | [書店](example-bookshop.md) |
+| 模式一：從世界觀順著推 | [燈塔](example-lighthouse.md) |
+| 模式二與延伸三：先有主線，再檢查人物 | [小紅帽](example-little-red-riding-hood.md)、[代筆人](example-ghostwriter.md)、[書店](example-bookshop.md) |
+| 延伸一：從人物起手 | [小紅帽](example-little-red-riding-hood.md) |
+| 延伸一：從主題起手 | [書店](example-bookshop.md) |
+| 延伸一：從結局倒推、從遊戲機制起手 | [起手路線](example-routes.md) |
+| 延伸四：留白清單 | [小紅帽](example-little-red-riding-hood.md)、[燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[書店](example-bookshop.md) |
+| 世界觀怎麼建：推演前先有的三樣東西 | [記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) |
+| 世界觀怎麼建：從規則起手、加新設定前的檢查 | [記憶燈](example-memory-lamps.md) |
+| 模式三：架場子、選節點、推演 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)；對照用的是[神權之戰](example-divine-war.md) |
+| 模式三：推演和節點對不上 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md) |
+| 模式三：三種要素 | [記憶燈](example-memory-lamps.md) |
+| 模式三：多層說法、伏筆、狀態標記 | [試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) |
+| 模式三：多人的設定衝突 | [船隊](example-river-fleet.md)（模擬） |
+| 走向不預先定：情境包 | [船隊](example-river-fleet.md) |
+| 加入遊戲需求，延伸五的反方向 | [記憶燈](example-memory-lamps.md) |
+| 玩家的選擇：方式一、方式三 | [代筆人](example-ghostwriter.md) |
+| 玩家的選擇：方式二 | [代筆人](example-ghostwriter.md)、[船隊](example-river-fleet.md)、[藥局](example-night-pharmacy.md) |
+| 選擇太多的時候：分支後收束、片段式敘事 | [藥局](example-night-pharmacy.md) |
+| 大綱到分場：結局、分場表、接得起來、解釋在前 | [試跑](example-stage-first-run.md)、[燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md)、[書店](example-bookshop.md) |
+| 大綱到分場：調動呈現的順序 | [燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[書店](example-bookshop.md) |
+| 節奏：依鬆緊調整 | [試跑](example-stage-first-run.md)、[燈塔](example-lighthouse.md)、[代筆人](example-ghostwriter.md)、[記憶燈](example-memory-lamps.md) |
+| 結構模板 | [書店](example-bookshop.md)（起承轉合）、[結構模板](example-structure-templates.md)（三幕、英雄旅程、Save the Cat、故事圈） |
+| 方法 9：承諾、推進、兌現 | [結構模板](example-structure-templates.md) |
+| 雪花法、邊寫邊發現 | [雪花法](example-snowflake.md) |
+| 迭代：改了什麼就重跑什麼 | [記憶燈](example-memory-lamps.md)、[船隊](example-river-fleet.md) |
+| 迭代：人物分級、誰負責哪張表 | [船隊](example-river-fleet.md) |
+
+延伸一路線圖上的七種起手點，現在每一種都有範例走過：世界觀（燈塔，用模式一）、主題（書店）、人物（小紅帽）、遊戲機制與結局（起手路線）、主線（代筆人）、局面（船隊）。
 
 ## 各階段涵蓋到什麼程度
 
@@ -143,12 +184,12 @@ flowchart TD
 
 | 階段 | 涵蓋程度 |
 | --- | --- |
-| 什麼都沒有，要想出題材或世界 | [from-zero.md](from-zero.md) 有一份草案，只處理到「找出起手點」。世界觀怎麼建見 [world-building.md](world-building.md)：提出者的回答加上 Claude 的草案，沒有實際用過 |
+| 什麼都沒有，要想出題材或世界 | [from-zero.md](from-zero.md) 有一份草案，只處理到「找出起手點」。世界觀怎麼建見 [world-building.md](world-building.md)：提出者的回答加上 Claude 的草案。兩者都有範例照著做過，沒有在實際的作品上用過 |
 | 有世界，要找出劇情的入口 | 模式三的「從節點延伸」有四種做法，有一份對照用的範例和兩份從頭試跑的範例（[試跑](example-stage-first-run.md)、[記憶燈](example-memory-lamps.md)） |
 | 有主線，要讓人物與衝突站得住 | 最完整。模式二、延伸、範本、症狀對照表都在處理這一段 |
 | 決定結局 | 模式三列了四種來源；[outline-to-scenes.md](outline-to-scenes.md) 補了確認結局的三個問題。草案；燈塔、代筆人、記憶燈三份範例照著做過，沒有在實際的作品上試過 |
-| 安排節奏、分場 | [outline-to-scenes.md](outline-to-scenes.md) 有一份草案。提出者列了節奏不對的跡象、鬆的段落的用途、三種調法，以及過場要素、戰鬥過場這兩種掌控鬆緊的方法；到什麼程度算不對仍是憑經驗 |
+| 安排節奏、分場 | [outline-to-scenes.md](outline-to-scenes.md) 有一份草案。提出者列了節奏不對的跡象、鬆的段落的用途、三種調法，以及過場要素、戰鬥過場這兩種掌控鬆緊的方法；到什麼程度算不對仍是憑經驗。範例照著做過，沒有在實際的作品上試過 |
 | 寫成劇本、台詞、演出 | 沒有，不在這個專案目前的範圍 |
 | 多個玩家互相影響的遊戲 | 沒有，決定不納入 |
 
-除了模式一、模式二，以及模式三和世界觀文件裡標明是提出者回答的部分，其餘都是草案。草案用一個童話範例跑過模式二、借一份公開設定試跑過一小段模式三，這兩次是 Claude 做的。2026-12-14 另外照著方法的步驟做了三份範例（燈塔、代筆人、記憶燈），框架或原則是提出者給的，細節是 Claude 補的，題材都是為示範而編；2026-12-16 再補了兩份（船隊、書店），這兩份沒有提出者的框架。還沒有人照著做出一個實際的作品。
+除了模式一、模式二，以及模式三和世界觀文件裡標明是提出者回答的部分，其餘都是草案。草案用一個童話範例跑過模式二、借一份公開設定試跑過一小段模式三，這兩次是 Claude 做的。2026-12-14 另外照著方法的步驟做了三份範例（燈塔、代筆人、記憶燈），框架或原則是提出者給的，細節是 Claude 補的，題材都是為示範而編；2026-12-16 再補了幾份（船隊、書店、藥局等），這幾份沒有提出者的框架。還沒有人照著做出一個實際的作品。
