@@ -1,6 +1,6 @@
 # 可填寫的範本
 
-2026-12-12 整理。**整份文件都是 Claude 提出的草案，不是討論的結論。**
+2026-12-12 整理，2026-12-16 最後更新（加上「其他填過的例子」）。**整份文件都是 Claude 提出的草案，不是討論的結論。**
 
 把 [story-design-method.md](story-design-method.md) 的模式二、[other-methods-and-extensions.md](other-methods-and-extensions.md) 的延伸，以及 [stage-first-method.md](stage-first-method.md) 的模式三，整理成可以直接複製去填的表格。前七個範本各附一個填好的例子，例子取自[小紅帽的範例](example-little-red-riding-hood.md)；遊戲需求表例外，小紅帽沒有玩法，需求是另外假設的。第八到十二個的填寫例子在[模式三的試跑範例](example-stage-first-run.md)，各範本下面有連結。之後的範例又填了哪些，見文末的[其他填過的例子](#其他填過的例子)。
 
